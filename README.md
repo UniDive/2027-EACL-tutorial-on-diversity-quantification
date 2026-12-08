@@ -10,5 +10,5 @@ Contents
 ------------------
 This tutorial builds upon teh outcomes of Working Group 4 in UniDive. It was submitted to the EACL/NAACL/COLING 2027 Joint Call for Tutorial Proposals, and selected to be presented at EACL 2027 in Athens, Greece.
 
-See the [original proposal](1-proposal:diversity_tutorial_proposal_acl_2027.pdf). More details will be available soon.
+See the [original proposal](1-proposal/diversity_tutorial_proposal_acl_2027.pdf). More details will be available soon.
 
